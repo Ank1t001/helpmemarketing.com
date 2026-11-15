@@ -1,0 +1,48 @@
+{
+ "edition": "004",
+ "runs": [
+  {
+   "stage": "profiles",
+   "actor": "apify/instagram-profile-scraper",
+   "run_id": "mOorwo38fiBoOficO",
+   "dataset_id": "EDgsxRXIRBdvEouiw",
+   "started_at": "2026-11-15T14:16:13.573Z",
+   "finished_at": "2026-11-15T14:16:37.735Z",
+   "cap_usd": 0.25,
+   "accounts": [
+    "vitalitymdtoronto",
+    "signature_cosmetic_clinic",
+    "laserbodymd",
+    "skinvitality",
+    "spamedicamedspa"
+   ],
+   "items": 5,
+   "hit_cap": false,
+   "saved": "editions/004/raw/source_profiles.json.gz"
+  },
+  {
+   "stage": "posts",
+   "actor": "apify/instagram-scraper",
+   "run_id": "muOr3ceSmVkuXVeQW",
+   "dataset_id": "e8pGfYcxCQyr6CeKx",
+   "started_at": "2026-11-15T14:16:38.358Z",
+   "finished_at": "2026-11-15T14:17:20.870Z",
+   "cap_usd": 2.0,
+   "input": {
+    "resultsType": "posts",
+    "resultsLimit": 80,
+    "date_filter": null
+   },
+   "accounts": [
+    "vitalitymdtoronto",
+    "signature_cosmetic_clinic",
+    "laserbodymd",
+    "skinvitality",
+    "spamedicamedspa"
+   ],
+   "items": 320,
+   "hit_cap": false,
+   "saved": "editions/004/raw/source_posts.jsonl.gz"
+  }
+ ]
+}

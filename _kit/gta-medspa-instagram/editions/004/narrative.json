@@ -1,0 +1,47 @@
+{
+"edition": "004",
+"comparability": "The accounts publish for different audiences and at very different volumes this month: {{w.p.min_posts}} to {{w.p.max_posts}} posts in the window among the {{w.p.readable}} readable accounts, from clinics with {{a.spa.followers}} to {{a.las.followers}} followers. One of the five could not be read at all. Likes are hidden on {{w.p.likes_hidden}} posts and are never counted as zero. Read each account against its own median, not as a league table.",
+"findings": [
+{"title": "One account published {{a.vit.posts_in_window}} posts while another published {{a.las.posts_in_window}}", "text": "VitalityMD published {{a.vit.posts_in_window}} posts in the window, {{a.vit.reels}} of them reels, compared with {{a.las.posts_in_window}} from Laserbody MD. That is {{r.vit.las.posts_in_window}} times as many. The counts say how often each account posted, not how well the posts worked. <b>Denominator:</b> posts published in the window by each readable account ({{p.posts_all}} posts across {{w.p.readable}} accounts)."},
+{"title": "The two strongest readings this month came from a reel and from a carousel", "text": "VitalityMD's highest-played reel reached {{s.vit.plays}} plays, {{s.vit.plays_vs_median}} times the account's own median of {{a.vit.median_plays}} plays. Signature Cosmetic Clinic's Halloween carousel recorded {{s.sig.likes}} likes, {{s.sig.likes_vs_median}} times the account's median of {{a.sig.median_likes}} likes. A play is a view, not a person, and likes on a staff photo say nothing about bookings. <b>Denominator:</b> own posts in the window with counts visible (reels with plays: {{a.vit.reels_with_plays}} for VitalityMD; likes visible: {{a.sig.likes_visible}} for Signature Cosmetic Clinic)."},
+{"title": "All four readable accounts posted a different number of times than in edition {{PREV_EDITION}}", "text": "Compared with edition {{PREV_EDITION}}, VitalityMD went from {{prev.vit.posts_in_window}} to {{a.vit.posts_in_window}} posts, Signature Cosmetic Clinic from {{prev.sig.posts_in_window}} to {{a.sig.posts_in_window}}, Laserbody MD from {{prev.las.posts_in_window}} to {{a.las.posts_in_window}} and SpaMedica from {{prev.spa.posts_in_window}} to {{a.spa.posts_in_window}}. This is an observation across two windows, not a trend. <b>Denominator:</b> posts published in each edition's own window (edition {{PREV_EDITION}}: {{PREV_WINDOW}})."}
+],
+"findings_takeaway": "Posting pace moved more than any other figure this month. Ask your team how many posts a month it can sustain, then compare saves and shares seven days after posting for that pace.",
+"accounts": {
+"vit": {"blocks": [
+ ["What it published", "{{a.vit.posts_in_window}} posts from {{a.vit.first_post}} to {{a.vit.last_post}}: {{a.vit.reels}} reels and {{a.vit.carousels}} carousels, with {{t.vit.treatment}} coded as treatment or health education. One was a collaboration."],
+ ["Interpretation", "The median reel reached {{a.vit.median_plays}} plays, up from {{prev.vit.median_plays}} in edition {{PREV_EDITION}}, and the highest-played reel opened with the overlay line &ldquo;It&rsquo;s not just HOT FLASHES!!!&rdquo;. Median likes were {{a.vit.median_likes}} and median comments {{a.vit.median_comments}}."],
+ ["Limitation", "Likes are hidden on {{a.vit.likes_hidden}} of {{a.vit.own_posts}} own posts, so the likes median rests on {{a.vit.likes_visible}} posts. Boosting cannot be seen."],
+ ["One test", "Open the next three reels with an overlay line that names the symptom, then compare plays and saves after seven days against this month's median."]
+], "takeaway": "The pace is steady and the reel median moved up. Ask which opening lines the team can repeat, and read plays at seven days."},
+"sig": {"blocks": [
+ ["What it published", "{{a.sig.posts_in_window}} posts from {{a.sig.first_post}} to {{a.sig.last_post}}, of which {{a.sig.own_posts}} were its own and {{a.sig.collab_posts}} were collaborations. Formats: {{a.sig.reels}} reel, {{a.sig.carousels}} carousels and {{a.sig.statics}} static image."],
+ ["Interpretation", "The Halloween carousel recorded {{s.sig.likes}} likes against a median of {{a.sig.median_likes}}, and the account's one reel recorded {{a.sig.median_plays}} plays. Edition {{PREV_EDITION}} had {{prev.sig.posts_in_window}} posts and a median of {{prev.sig.median_plays}} plays across {{prev.sig.reels}} reels, so the two windows are not like-for-like."],
+ ["Limitation", "With {{a.sig.own_posts}} own posts, one post moves every median. Likes on a staff photo cannot be read as interest in a treatment."],
+ ["One test", "Post one treatment explainer as a carousel and compare saves after seven days with the Halloween carousel's saves."]
+], "takeaway": "One staff post carried the month. Ask whether the team can plan a treatment carousel with the same format, and measure saves at seven days."},
+"las": {"blocks": [
+ ["What it published", "{{a.las.posts_in_window}} reels from {{a.las.first_post}} to {{a.las.last_post}}, all coded as team and people content."],
+ ["Observed gap", "The last post before the window was on {{a.las.before1}} and the first inside it on {{a.las.first_post}}: {{a.las.gap_days}} days with no post. The reason is not known from public data."],
+ ["Interpretation", "The median reel reached {{a.las.median_plays}} plays and the highest reached {{a.las.max_plays}}. Edition {{PREV_EDITION}} had {{prev.las.posts_in_window}} post."],
+ ["One test", "Add one reel that shows a named treatment to the next four, and compare plays at seven days with the team-focused reels."]
+], "takeaway": "Every post this month was team content. Ask which treatment the clinic wants known, and compare plays at seven days."},
+"spa": {"blocks": [
+ ["What it published", "{{a.spa.posts_in_window}} posts from {{a.spa.first_post}} to {{a.spa.last_post}}: {{a.spa.statics}} static images and {{a.spa.reels}} reels. {{t.spa.offer_or_event}} were coded as offers or events, including a Black Friday teaser and a VIP event invitation."],
+ ["Interpretation", "The two reels reached a median of {{a.spa.median_plays}} plays and the highest-played reel opened with a held sign reading &ldquo;BEAUTY COMES FROM THE INSIDE&rdquo;. Edition {{PREV_EDITION}} had {{prev.spa.posts_in_window}} posts."],
+ ["Limitation", "Only {{a.spa.reels_with_plays}} reels carry play counts, so no median of reels is stable. An event invitation cannot be tied to attendance from public data."],
+ ["One test", "Post the event reminder as a reel and compare plays and comments after seven days with the static invitation."]
+], "takeaway": "Most posts were static and offer-led. Ask whether a reel version of the next event reminder changes plays at seven days."}
+},
+"patterns": [
+{"title": "Treatment and health education led the mix", "text": "{{W.p.t.treatment}} of {{p.posts_all}} posts were coded as treatment, most of them from VitalityMD. Team and people content followed with {{w.p.t.team_and_people}}."},
+{"title": "Reels outnumbered other formats", "text": "{{p.reels}} of {{p.own_posts}} own posts were reels, {{p.statics}} were static images and {{p.carousels}} were carousels."},
+{"title": "Two offers and events appeared", "text": "{{W.p.t.offer_or_event}} posts were coded as offers or events: {{w.t.spa.offer_or_event}} from SpaMedica and {{w.t.vit.offer_or_event}} from VitalityMD."}
+],
+"patterns_takeaway": "Format and topic are choices a team can plan. Ask which one it wants to test next, and read saves at seven days.",
+"tests": [
+{"title": "Name the symptom in the first line (finding 2)", "compare": "Three reels that open with an overlay naming a symptom against three that open with a greeting", "measure": "plays and saves seven days after posting"},
+{"title": "Plan a treatment carousel (finding 2)", "compare": "One treatment carousel against the next staff photo carousel", "measure": "saves and shares seven days after posting"},
+{"title": "Hold a posting pace for a month (finding 3)", "compare": "This month's post count against the next four weeks at the same pace", "measure": "median plays and median comments at the end of the window"}
+]
+}

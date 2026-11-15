@@ -1,0 +1,90 @@
+{
+ "edition": "004",
+ "note": "Cover frames of the standout posts, from the displayUrl in the saved post record; originals not kept (CDN links expire).",
+ "frames": {
+  "DfXeapFgUvj": {
+   "account": "vitalitymdtoronto",
+   "post_url": "https://www.instagram.com/p/DfXeapFgUvj/",
+   "source_field": "displayUrl",
+   "cdn_host": "instagram.fsyd4-1.fna.fbcdn.net",
+   "downloaded_utc": "2026-11-15T14:18:40+00:00",
+   "original_px": [
+    640,
+    1136
+   ],
+   "crop_box": [
+    0,
+    67,
+    640,
+    867
+   ],
+   "upscaled": false,
+   "source_sha256": "f2e2eb1f5b01cc11cce0bcf0495ceb66e82557bb4956521f0f13ec5e1722cac6",
+   "frame": "/assets/index/medspa/frames/vitalitymdtoronto-cycle004.webp",
+   "frame_sha256": "92bfbe91bd112527d3d8ddbf3a550c270ed708f33fc6028042eb33a72c94a7f0"
+  },
+  "DfIBxgAG8PT": {
+   "account": "signature_cosmetic_clinic",
+   "post_url": "https://www.instagram.com/p/DfIBxgAG8PT/",
+   "source_field": "displayUrl",
+   "cdn_host": "scontent-gru1-1.cdninstagram.com",
+   "downloaded_utc": "2026-11-15T14:18:39+00:00",
+   "original_px": [
+    1183,
+    1577
+   ],
+   "crop_box": [
+    0,
+    29,
+    1183,
+    1508
+   ],
+   "upscaled": false,
+   "source_sha256": "0b0cdf78267fc2998c78a0b25ecd8d14ef0f3d947f3663086ff9b06bd8f9c8b1",
+   "frame": "/assets/index/medspa/frames/signature_cosmetic_clinic-cycle004.webp",
+   "frame_sha256": "3e05aa45d3c29302daafa6815d07ea0f27cca911443d6c14851b92cf6840b01b"
+  },
+  "Derh561EpVY": {
+   "account": "laserbodymd",
+   "post_url": "https://www.instagram.com/p/Derh561EpVY/",
+   "source_field": "displayUrl",
+   "cdn_host": "scontent-fra3-2.cdninstagram.com",
+   "downloaded_utc": "2026-11-15T14:18:38+00:00",
+   "original_px": [
+    640,
+    1136
+   ],
+   "crop_box": [
+    0,
+    101,
+    640,
+    901
+   ],
+   "upscaled": false,
+   "source_sha256": "381e087f33b522f38c9aa9c01dbd6466b9712ab62847cb5cdf8be06fa0037f5b",
+   "frame": "/assets/index/medspa/frames/laserbodymd-cycle004.webp",
+   "frame_sha256": "b5dbd7dc1fbbb7a69eb0da01962b404bb60b8caf6ebbb9a57576040a657845ca"
+  },
+  "DfpcpH7hY7Y": {
+   "account": "spamedicamedspa",
+   "post_url": "https://www.instagram.com/p/DfpcpH7hY7Y/",
+   "source_field": "displayUrl",
+   "cdn_host": "instagram.fpoz3-1.fna.fbcdn.net",
+   "downloaded_utc": "2026-11-15T14:18:42+00:00",
+   "original_px": [
+    1080,
+    1920
+   ],
+   "crop_box": [
+    0,
+    171,
+    1080,
+    1521
+   ],
+   "upscaled": false,
+   "source_sha256": "70c095d10bad4660a973d45e89ee0f0b2b6b98dee7d5f7be3b9cc632107c7999",
+   "frame": "/assets/index/medspa/frames/spamedicamedspa-cycle004.webp",
+   "frame_sha256": "c473e936de396b72b700fc0798d28e02197e1927cd1ad3aa4c13ddedf0891f3c"
+  }
+ }
+}

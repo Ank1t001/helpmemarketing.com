@@ -1,0 +1,12 @@
+{
+ "edition": "004",
+ "status": "draft",
+ "collected_on": "2026-11-15",
+ "window": [
+  "2026-10-15",
+  "2026-11-14"
+ ],
+ "window_days": 31,
+ "timezone": "America/Toronto",
+ "snapshot_path": "/medspa-index/edition-004"
+}

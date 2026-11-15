@@ -1,0 +1,186 @@
+{
+ "edition": "004",
+ "method": "one primary content type and one topic per post, assigned by AI-assisted reading of the caption and the cover frame; pending review by Ankit Kumar before publication",
+ "types": [
+  "treatment",
+  "offer or event",
+  "recognition",
+  "team and people",
+  "greeting",
+  "results or patient story",
+  "trend or third-party content",
+  "brand message",
+  "product"
+ ],
+ "visual_scope": "cover frame or first image only; videos and later carousel slides were not reviewed",
+ "posts": {
+  "DfsBsxvl-kf": {
+   "type": "results or patient story",
+   "topic": "skincare routine results"
+  },
+  "DfH3b8yF87S": {
+   "type": "offer or event",
+   "topic": "Black Friday sale"
+  },
+  "De9kbbnFy6U": {
+   "type": "team and people",
+   "topic": "physician introduction"
+  },
+  "DfnPLYUjYcD": {
+   "type": "offer or event",
+   "topic": "VIP event"
+  },
+  "DfpcpH7hY7Y": {
+   "type": "brand message",
+   "topic": "clinic and consultations"
+  },
+  "DekIWnclyNv": {
+   "type": "offer or event",
+   "topic": "CoolSculpting cashback"
+  },
+  "De12NJwE01q": {
+   "type": "treatment",
+   "topic": "HydraFacial"
+  },
+  "DfCwmELicOv": {
+   "type": "treatment",
+   "topic": "weight loss"
+  },
+  "Dfp6xbZkZhJ": {
+   "type": "treatment",
+   "topic": "pelvic floor"
+  },
+  "DfH6Mkuipli": {
+   "type": "greeting",
+   "topic": "Halloween"
+  },
+  "DfhyvkgDh0F": {
+   "type": "treatment",
+   "topic": "menopause and hormones"
+  },
+  "DfnJaHnFRZR": {
+   "type": "treatment",
+   "topic": "vaginal health"
+  },
+  "DfXeapFgUvj": {
+   "type": "treatment",
+   "topic": "menopause and hormones"
+  },
+  "DfVRDF0gNas": {
+   "type": "treatment",
+   "topic": "iron deficiency"
+  },
+  "Dfcgd9ilCL-": {
+   "type": "treatment",
+   "topic": "facials"
+  },
+  "DfP7f02gLUq": {
+   "type": "treatment",
+   "topic": "vaginal health"
+  },
+  "DfIBxgAG8PT": {
+   "type": "greeting",
+   "topic": "Halloween"
+  },
+  "Deo4ho3TgU5": {
+   "type": "team and people",
+   "topic": "staff story"
+  },
+  "DfFjLn5jIsf": {
+   "type": "results or patient story",
+   "topic": "Exomind patient story"
+  },
+  "Dfsee4qgE8k": {
+   "type": "treatment",
+   "topic": "intimate health"
+  },
+  "De9gHc-DXbz": {
+   "type": "treatment",
+   "topic": "cancer care and intimate health"
+  },
+  "DewXDmOkcVB": {
+   "type": "treatment",
+   "topic": "iron deficiency"
+  },
+  "DehzNR-Ai9j": {
+   "type": "offer or event",
+   "topic": "National Menopause Show"
+  },
+  "Derc90Xk_w8": {
+   "type": "treatment",
+   "topic": "menopause and hormones"
+  },
+  "De4q1JPv6tu": {
+   "type": "treatment",
+   "topic": "skin tightening"
+  },
+  "DekCabsCGdI": {
+   "type": "brand message",
+   "topic": "women's health"
+  },
+  "DfQO6z6BEwq": {
+   "type": "trend or third-party content",
+   "topic": "skin tightening"
+  },
+  "DezTx4CiEr9": {
+   "type": "treatment",
+   "topic": "skin goals and laser hair removal"
+  },
+  "DfDO8ewqsB5": {
+   "type": "trend or third-party content",
+   "topic": "podcast guest"
+  },
+  "DfALyivgMUm": {
+   "type": "treatment",
+   "topic": "menopause and hormones"
+  },
+  "DfQps3XDW8I": {
+   "type": "team and people",
+   "topic": "staff tips"
+  },
+  "DexsjA0j-yL": {
+   "type": "team and people",
+   "topic": "staff humour"
+  },
+  "Derh561EpVY": {
+   "type": "team and people",
+   "topic": "laser hair removal humour"
+  },
+  "DfqXcVEK4mu": {
+   "type": "brand message",
+   "topic": "general"
+  },
+  "DfXopsMm1N_": {
+   "type": "treatment",
+   "topic": "skin analysis"
+  },
+  "DfirRcPxYC8": {
+   "type": "team and people",
+   "topic": "clinic humour"
+  }
+ },
+ "standout_visuals": {
+  "Derh561EpVY": "The cover frame shows a client in dark protective goggles beside a handheld laser device, with the overlay text &ldquo;POV: The treatment hasn&rsquo;t started and your client is already like this&rdquo;: a humorous opening for a laser hair removal topic.",
+  "DfIBxgAG8PT": "The cover image shows three people in Halloween costumes taking a close selfie in the clinic, with the Signature Cosmetic Clinic sign partly visible behind them.",
+  "DfXeapFgUvj": "The cover frame shows a woman in a white coat holding a stethoscope in an exam room, with the overlay text &ldquo;It&rsquo;s not just HOT FLASHES!!!&rdquo;.",
+  "DfpcpH7hY7Y": "The cover frame shows a woman in a white coat and red scrubs holding a printed sign that reads &ldquo;BEAUTY COMES FROM THE INSIDE&rdquo;, with the same words as overlay text, in the clinic entrance."
+ },
+ "standout_frames": {
+  "Derh561EpVY": "a client in dark goggles beside a handheld laser device, with the overlay text &ldquo;POV: The treatment hasn&rsquo;t started and your client is already like this&rdquo;",
+  "DfIBxgAG8PT": "three people in Halloween costumes taking a selfie in the clinic",
+  "DfXeapFgUvj": "a woman in a white coat holding a stethoscope, with the overlay text &ldquo;It&rsquo;s not just HOT FLASHES!!!&rdquo;",
+  "DfpcpH7hY7Y": "a woman in a white coat and red scrubs holding a sign that reads &ldquo;BEAUTY COMES FROM THE INSIDE&rdquo;"
+ },
+ "standout_titles": {
+  "Derh561EpVY": "A laser hair removal reel that opened with a humorous point-of-view line",
+  "DfIBxgAG8PT": "A Halloween carousel with staff in costume",
+  "DfXeapFgUvj": "A menopause reel that opened with a bold overlay line",
+  "DfpcpH7hY7Y": "A clinic reel that opened with a held sign"
+ },
+ "frame_crop": {
+  "Derh561EpVY": 0.3,
+  "DfIBxgAG8PT": 0.3,
+  "DfXeapFgUvj": 0.2,
+  "DfpcpH7hY7Y": 0.3
+ }
+}
