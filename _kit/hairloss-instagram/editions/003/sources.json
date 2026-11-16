@@ -1,0 +1,35 @@
+{
+ "edition": "003",
+ "collected_on": "2026-11-16",
+ "runs": [
+  {
+   "stage": "posts",
+   "actor": "apify/instagram-scraper",
+   "run_id": "JNDk3WUtOypddlCej",
+   "dataset_id": "JgDCyfmhTkJQCfFkj",
+   "started_at": "2026-11-16T14:21:15Z",
+   "input": {
+    "resultsType": "posts",
+    "resultsLimit": 200,
+    "onlyPostsNewerThan": "2026-08-18"
+   },
+   "items": 176
+  },
+  {
+   "stage": "followers",
+   "actor": "apify/instagram-profile-scraper",
+   "run_id": "G0UdiRbg5xMHe1Rg7",
+   "dataset_id": "Mf8lX5wJD8lQwJlDo",
+   "started_at": "2026-11-16T14:22:38Z",
+   "items": 7
+  },
+  {
+   "stage": "ads",
+   "actor": "apify/facebook-ads-scraper",
+   "run_id": "tNKSbQFNr6RUI57vM",
+   "dataset_id": "B9tMyUaHVSOaWh0rt",
+   "started_at": "2026-11-16T14:23:04Z",
+   "items": 75
+  }
+ ]
+}

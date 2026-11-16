@@ -1,0 +1,2358 @@
+{
+ "edition": "003",
+ "window": [
+  "2026-08-18",
+  "2026-11-16"
+ ],
+ "scraped_at": "2026-11-16",
+ "weights": {
+  "discovery": 0.3,
+  "interest": 0.2,
+  "consideration": 0.3,
+  "conversion": 0.2
+ },
+ "brands_total": 7,
+ "handles_total": 7,
+ "ranked": 7,
+ "posts_analysed": 174,
+ "comments_recorded": 116,
+ "brands_with_ads": 4,
+ "ads_checked_at": "2026-11-16",
+ "collab_posts": [
+  {
+   "brand": "The Toronto Hair Transplant Clinic",
+   "owner": "sovereignmale",
+   "shortcode": "Dfmv5JWxTMG",
+   "date": "2026-11-11",
+   "fmt": "Static",
+   "likes": 53,
+   "comments": 3,
+   "plays": null,
+   "hook": "Today, our team remembers those who never came home. With gratitude and respect, we honour their service and carry their memory forward."
+  },
+  {
+   "brand": "The Toronto Hair Transplant Clinic",
+   "owner": "sovereignskin",
+   "shortcode": "DeZf8P2Rvuc",
+   "date": "2026-10-12",
+   "fmt": "Reel",
+   "likes": 113,
+   "comments": 5,
+   "plays": 4086,
+   "hook": "🍂Happy Thanksgiving!"
+  },
+  {
+   "brand": "Truly You",
+   "owner": "michaelvestri",
+   "shortcode": "Dejzg_NR1rV",
+   "date": "2026-10-16",
+   "fmt": "Reel",
+   "likes": null,
+   "comments": 18,
+   "plays": 4291,
+   "hook": "Have you ever heard of trichology?"
+  }
+ ],
+ "board": [
+  {
+   "name": "Truly You",
+   "group": "NON-SURGICAL",
+   "handles": [
+    "trulyyouhair"
+   ],
+   "frame_slug": "truly-you",
+   "followers": 6862,
+   "posts": 22,
+   "reels": 7,
+   "ads": 0,
+   "conversion": {
+    "ask": "booking",
+    "ask_text": "Free assessment or booking ask on about half of posts",
+    "route": "Booking page, phone and email on the website",
+    "steps": 3,
+    "steps_text": "Leaves the app"
+   },
+   "reel_share": 32,
+   "avg_plays": 2650.285714285714,
+   "total_plays": 18552,
+   "ppf": 0.3862264229504101,
+   "avg_likes": 26.09090909090909,
+   "median_likes": 13.5,
+   "total_comments": 31,
+   "avg_comments": 1.4090909090909092,
+   "median_comments": 0.0,
+   "zero_comment_posts": 15,
+   "er": 0.40075779656076943,
+   "c2l": 5.400696864111499,
+   "top": {
+    "shortcode": "Dd1ahf3kcbI",
+    "likes": 103,
+    "fmt": "Carousel",
+    "plays": null,
+    "x_median": 7.6,
+    "hook": "A partnership we’re proud of! 🇨🇦✨ @laboratoirenature"
+   },
+   "peak": {
+    "shortcode": "DdB_eEYx4Ru",
+    "plays": 11549,
+    "x_followers": 1.68
+   },
+   "postlog": [
+    {
+     "date": "2026-11-03",
+     "fmt": "Static",
+     "hook": "🚿CAN YOU REALLY TRAIN YOUR HAIR TO BE LESS GREASY?",
+     "theme": "Hair loss education",
+     "likes": 29,
+     "comments": 4,
+     "plays": null,
+     "shortcode": "DfSRjH7Jbns"
+    },
+    {
+     "date": "2026-10-26",
+     "fmt": "Static",
+     "hook": "📣 HAIR REPLACEMENT COURSE ,  NEW 2027 DATES ANNOUNCED!",
+     "theme": "Promo and products",
+     "likes": 13,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De9se6TRuay"
+    },
+    {
+     "date": "2026-10-23",
+     "fmt": "Reel",
+     "hook": "🔬TRICHO TRIVIA: WHAT IS YOUR SCALP TRYING TO TELL YOU?",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 0,
+     "plays": 649,
+     "shortcode": "De2Aeg-JoME"
+    },
+    {
+     "date": "2026-10-22",
+     "fmt": "Reel",
+     "hook": "“Can people tell it’s not my real hair?” With the right custom hair solution, the answer is NO. 👏",
+     "theme": "Hair loss education",
+     "likes": 7,
+     "comments": 0,
+     "plays": 644,
+     "shortcode": "DezGoQDxxwE"
+    },
+    {
+     "date": "2026-10-16",
+     "fmt": "Static",
+     "hook": "NEW 2027 DATES | STUDY TRICHOLOGY IN #TORONTO 🇨🇦",
+     "theme": "Partnership, launch and news",
+     "likes": 52,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "Dejqw8GR54P"
+    },
+    {
+     "date": "2026-10-07",
+     "fmt": "Carousel",
+     "hook": "#BreastCancerAwarenessMonth 🌸 When so much is changing, looking and feeling like yourself matters.",
+     "theme": "Awareness day and greetings",
+     "likes": 20,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeMfuLFkY3u"
+    },
+    {
+     "date": "2026-10-02",
+     "fmt": "Reel",
+     "hook": "#BFRBAwarenessWeek 📣TRICHOTILLOMANIA: YOUR HAIR LOSS DOESN’T DEFINE YOU",
+     "theme": "Awareness day and greetings",
+     "likes": 16,
+     "comments": 0,
+     "plays": 3006,
+     "shortcode": "Dd_6uf6pLBi"
+    },
+    {
+     "date": "2026-10-01",
+     "fmt": "Carousel",
+     "hook": "🎓CONGRATULATIONS to our ✨Hair Replacement Foundations Course✨ graduates from the  #TrulyYouAcademy!",
+     "theme": "Partnership, launch and news",
+     "likes": 55,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Dd9NpDekZz-"
+    },
+    {
+     "date": "2026-09-29",
+     "fmt": "Carousel",
+     "hook": "3 Months of Treatment at #TrulyYouHair 🔥",
+     "theme": "Result reveal",
+     "likes": 14,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dd4BmErkXXI"
+    },
+    {
+     "date": "2026-09-28",
+     "fmt": "Carousel",
+     "hook": "A partnership we’re proud of! 🇨🇦✨ @laboratoirenature",
+     "theme": "Partnership, launch and news",
+     "likes": 103,
+     "comments": 17,
+     "plays": null,
+     "shortcode": "Dd1ahf3kcbI"
+    },
+    {
+     "date": "2026-09-25",
+     "fmt": "Carousel",
+     "hook": "🎓 CONGRATULATIONS TO OUR SEPTEMBER 2026 “INTRO TO TRICHOLOGY” GRADUATING CLASS!🎓",
+     "theme": "Partnership, launch and news",
+     "likes": 55,
+     "comments": 4,
+     "plays": null,
+     "shortcode": "DdtcEy7gEAP"
+    },
+    {
+     "date": "2026-09-17",
+     "fmt": "Carousel",
+     "hook": "💡PRODUCT SPOTLIGHT: PRIVATE LABEL, HAIR BY #TRULYYOUHAIR",
+     "theme": "Promo and products",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdZacbaiQQp"
+    },
+    {
+     "date": "2026-09-14",
+     "fmt": "Carousel",
+     "hook": "👏 PROGRESS WORTH CELEBRATING!",
+     "theme": "Result reveal",
+     "likes": 12,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdRlxSxEQxj"
+    },
+    {
+     "date": "2026-09-10",
+     "fmt": "Reel",
+     "hook": "💙 ALOPECIA HAS MANY FACES.",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 0,
+     "plays": 652,
+     "shortcode": "DdHBcnQRM48"
+    },
+    {
+     "date": "2026-09-08",
+     "fmt": "Reel",
+     "hook": "💧 IS MY WATER CAUSING MY HAIR LOSS?",
+     "theme": "Hair loss education",
+     "likes": 95,
+     "comments": 0,
+     "plays": 11549,
+     "shortcode": "DdB_eEYx4Ru"
+    },
+    {
+     "date": "2026-09-04",
+     "fmt": "Static",
+     "hook": "🎒SEPTEMBER IS A BIG MONTH FOR OUR KIDS!",
+     "theme": "Hair loss education",
+     "likes": 19,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dc3g2AlRhlU"
+    },
+    {
+     "date": "2026-09-01",
+     "fmt": "Reel",
+     "hook": "RECLAIM YOUR HAIR ✨ RECLAIM YOUR RITUAL.",
+     "theme": "Other",
+     "likes": 12,
+     "comments": 0,
+     "plays": 1133,
+     "shortcode": "DcvwhgWxhF9"
+    },
+    {
+     "date": "2026-08-31",
+     "fmt": "Carousel",
+     "hook": "Medical hair loss requires more than hair. It requires expertise. 💙",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DctPA6vEWBa"
+    },
+    {
+     "date": "2026-08-27",
+     "fmt": "Static",
+     "hook": "📣 ONE MONTH TO GO ,  Hair Replacement Foundations Course | September 27-29,",
+     "theme": "Promo and products",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dci1xbDRzBw"
+    },
+    {
+     "date": "2026-08-25",
+     "fmt": "Carousel",
+     "hook": "🔥 REAL RESULTS. EVIDENCE-BASED CARE.",
+     "theme": "Result reveal",
+     "likes": 11,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dcd12yNkfGz"
+    },
+    {
+     "date": "2026-08-20",
+     "fmt": "Static",
+     "hook": "Hair enhancement is a specialty. Trust a specialist. 🥼",
+     "theme": "Team and credentials",
+     "likes": 27,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DcRAMX9xLoo"
+    },
+    {
+     "date": "2026-08-18",
+     "fmt": "Reel",
+     "hook": "Microneedling: stimulating new possibilities for hair growth at #TrulyYouHair 🌱",
+     "theme": "Treatment explainer",
+     "likes": 7,
+     "comments": 1,
+     "plays": 919,
+     "shortcode": "DcLr-QExZFv"
+    }
+   ],
+   "ranked": true,
+   "flag": "0.25 to 1x",
+   "pillars": {
+    "discovery": 78.6,
+    "interest": 92.9,
+    "consideration": 92.9,
+    "conversion": 70
+   },
+   "score": 84,
+   "rank": 1
+  },
+  {
+   "name": "Ottawa Hair Loss Clinic",
+   "group": "NON-SURGICAL",
+   "handles": [
+    "ottawahairlossclinicandwellnes"
+   ],
+   "frame_slug": "ottawa-hair-loss-clinic",
+   "followers": 4372,
+   "posts": 53,
+   "reels": 19,
+   "ads": 1,
+   "conversion": {
+    "ask": "booking",
+    "ask_text": "Book a hair and scalp consultation on most posts",
+    "route": "Bio link to the clinic website, phone",
+    "steps": 3,
+    "steps_text": "Leaves the app"
+   },
+   "reel_share": 36,
+   "avg_plays": 1301.9473684210527,
+   "total_plays": 24737,
+   "ppf": 0.29779217027014016,
+   "avg_likes": 9.358490566037736,
+   "median_likes": 7,
+   "total_comments": 63,
+   "avg_comments": 1.1886792452830188,
+   "median_comments": 1,
+   "zero_comment_posts": 25,
+   "er": 0.24124359129278944,
+   "c2l": 12.701612903225806,
+   "top": {
+    "shortcode": "DeAlf_0AAv7",
+    "likes": 56,
+    "fmt": "Static",
+    "plays": null,
+    "x_median": 8.0,
+    "hook": "Behind every hair concern is a story. Stop guessing and let’s look at the science."
+   },
+   "peak": {
+    "shortcode": "DdU2IL3RZ1f",
+    "plays": 4890,
+    "x_followers": 1.12
+   },
+   "postlog": [
+    {
+     "date": "2026-11-15",
+     "fmt": "Carousel",
+     "hook": "Research: Liu et al., Nature Reviews Disease Primers (2025); American Academy of Dermatology, Finding the Right Treatments for Genetic Hair Loss (2022...",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 3,
+     "plays": null,
+     "shortcode": "DfvgxjclOOm"
+    },
+    {
+     "date": "2026-11-14",
+     "fmt": "Reel",
+     "hook": "YOUR SCALP IS NOT A GARDEN.",
+     "theme": "Hair loss education",
+     "likes": 2,
+     "comments": 0,
+     "plays": 160,
+     "shortcode": "Dfs-NlARNpg"
+    },
+    {
+     "date": "2026-11-13",
+     "fmt": "Static",
+     "hook": "THE HAIR LOSS DETECTIVE | CASE FILE 001",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DfqUluPhMbt"
+    },
+    {
+     "date": "2026-11-11",
+     "fmt": "Static",
+     "hook": "Lest We Forget.",
+     "theme": "Other",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dfmys0pR_1L"
+    },
+    {
+     "date": "2026-10-31",
+     "fmt": "Carousel",
+     "hook": "MENOPAUSE & HAIR LOSS | Can Estrogen Therapy Really Help?",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 3,
+     "plays": null,
+     "shortcode": "DfLXfzflEKC"
+    },
+    {
+     "date": "2026-10-30",
+     "fmt": "Static",
+     "hook": "ONE CLIENT. ONE JOURNEY. PROGRESS DOCUMENTED OVER TIME.",
+     "theme": "Result reveal",
+     "likes": 9,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfIw3W_xaSr"
+    },
+    {
+     "date": "2026-10-29",
+     "fmt": "Carousel",
+     "hook": "BEYOND THE SCALP | FUNCTIONAL & WHOLE-BODY WELLNESS",
+     "theme": "Hair loss education",
+     "likes": 11,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DfGOELpFPDK"
+    },
+    {
+     "date": "2026-10-29",
+     "fmt": "Reel",
+     "hook": "3 HAIR LOSS MYTHS THAT COULD BE DELAYING YOUR ANSWERS.",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 1,
+     "plays": 218,
+     "shortcode": "DfDrDkgxea9"
+    },
+    {
+     "date": "2026-10-26",
+     "fmt": "Reel",
+     "hook": "YOUR FERRITIN IS NORMAL. BUT YOUR HAIR IS STILL SHEDDING.",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 0,
+     "plays": 337,
+     "shortcode": "De-cSWyRwA5"
+    },
+    {
+     "date": "2026-10-24",
+     "fmt": "Carousel",
+     "hook": "YOUR SCALP HAS A VOICE. ARE YOU LISTENING?",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De5WDlUFJy9"
+    },
+    {
+     "date": "2026-10-23",
+     "fmt": "Static",
+     "hook": "YOUR HAIR HAS A TIMELINE. HAVE YOU CONNECTED THE DOTS?",
+     "theme": "Hair loss education",
+     "likes": 9,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De2to3ix80m"
+    },
+    {
+     "date": "2026-10-22",
+     "fmt": "Reel",
+     "hook": "Your hair loss tells a story. Are we asking the right questions?",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 2,
+     "plays": 275,
+     "shortcode": "De0LPtrRBUg"
+    },
+    {
+     "date": "2026-10-21",
+     "fmt": "Reel",
+     "hook": "WHAT IF THE NEXT CHAPTER OF YOUR HAIR JOURNEY LOOKED DIFFERENT?",
+     "theme": "Promo and products",
+     "likes": 10,
+     "comments": 0,
+     "plays": 4828,
+     "shortcode": "DexkVBURW-m"
+    },
+    {
+     "date": "2026-10-20",
+     "fmt": "Carousel",
+     "hook": "BEYOND HAIR.",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Deu-r3zFEzU"
+    },
+    {
+     "date": "2026-10-19",
+     "fmt": "Reel",
+     "hook": "YOUR HAIR IS GROWING, RESTING… AND SHEDDING. BUT DO YOU KNOW WHY?",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 2,
+     "plays": 166,
+     "shortcode": "DesaEsDxqIf"
+    },
+    {
+     "date": "2026-10-18",
+     "fmt": "Static",
+     "hook": "At Ottawa Hair Loss Clinic & Wellness, we look at the bigger story: when the changes started, how the hair-loss pattern is developing, what the scalp...",
+     "theme": "Hair loss education",
+     "likes": 15,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Dep1fGwx76E"
+    },
+    {
+     "date": "2026-10-17",
+     "fmt": "Carousel",
+     "hook": "ZINC & HAIR LOSS",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 3,
+     "plays": null,
+     "shortcode": "DenT8NWlLEL"
+    },
+    {
+     "date": "2026-10-16",
+     "fmt": "Reel",
+     "hook": "Before I became a trichologist, I was someone experiencing hair loss. 🤎",
+     "theme": "Team and credentials",
+     "likes": 17,
+     "comments": 5,
+     "plays": 3517,
+     "shortcode": "DekqFu7t5uL"
+    },
+    {
+     "date": "2026-10-15",
+     "fmt": "Static",
+     "hook": "REAL CLIENT. REAL RESULTS. ONE SESSION.",
+     "theme": "Result reveal",
+     "likes": 14,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeiEFp1RctL"
+    },
+    {
+     "date": "2026-10-15",
+     "fmt": "Carousel",
+     "hook": "Can stress really affect your hair? Let’s look at the research.",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Defp1iCFBKt"
+    },
+    {
+     "date": "2026-10-13",
+     "fmt": "Reel",
+     "hook": "From Ottawa to Casablanca, Morocco. 🇨🇦🇲🇦",
+     "theme": "Promo and products",
+     "likes": 5,
+     "comments": 0,
+     "plays": 255,
+     "shortcode": "DedArE3x5YB"
+    },
+    {
+     "date": "2026-10-12",
+     "fmt": "Static",
+     "hook": "This Thanksgiving, our hearts are filled with gratitude.",
+     "theme": "Awareness day and greetings",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeZTuN3xr_I"
+    },
+    {
+     "date": "2026-10-04",
+     "fmt": "Carousel",
+     "hook": "Noticing more hair in your brush or shower this fall? 🍂",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeEXHP1gOII"
+    },
+    {
+     "date": "2026-10-02",
+     "fmt": "Static",
+     "hook": "Behind every hair concern is a story. Stop guessing and let’s look at the science.",
+     "theme": "Hair loss education",
+     "likes": 56,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeAlf_0AAv7"
+    },
+    {
+     "date": "2026-10-02",
+     "fmt": "Reel",
+     "hook": "When learning becomes part of your DNA, you go above and beyond to gain knowledge that transforms client care.",
+     "theme": "Promo and products",
+     "likes": 4,
+     "comments": 0,
+     "plays": 177,
+     "shortcode": "Dd_Vhu7A0LZ"
+    },
+    {
+     "date": "2026-10-02",
+     "fmt": "Reel",
+     "hook": "October is Breast Cancer Awareness Month. 🎀",
+     "theme": "Awareness day and greetings",
+     "likes": 4,
+     "comments": 1,
+     "plays": 280,
+     "shortcode": "Dd-KyppRF9Y"
+    },
+    {
+     "date": "2026-09-30",
+     "fmt": "Static",
+     "hook": "Progress doesn’t always happen overnight and it doesn’t look the same for everyone.",
+     "theme": "Result reveal",
+     "likes": 7,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dd5AY99IwFc"
+    },
+    {
+     "date": "2026-09-28",
+     "fmt": "Carousel",
+     "hook": "Itchy, burning or tight scalp after hair colour? Don’t automatically dismiss it as “sensitivity.”",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Dd2REU2FMfl"
+    },
+    {
+     "date": "2026-09-27",
+     "fmt": "Static",
+     "hook": "Clarity Before Treatment.",
+     "theme": "Hair loss education",
+     "likes": 11,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Ddz0eE3xYel"
+    },
+    {
+     "date": "2026-09-23",
+     "fmt": "Static",
+     "hook": "Real hair progress begins with understanding the root cause. 🔬✨",
+     "theme": "Result reveal",
+     "likes": 7,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdpR7D2lBG6"
+    },
+    {
+     "date": "2026-09-22",
+     "fmt": "Reel",
+     "hook": "A sudden smooth or patchy area of hair loss deserves attention.",
+     "theme": "Hair loss education",
+     "likes": 7,
+     "comments": 3,
+     "plays": 284,
+     "shortcode": "Ddm6nPlRLR7"
+    },
+    {
+     "date": "2026-09-21",
+     "fmt": "Carousel",
+     "hook": "Ferritin is a blood marker that reflects your body’s stored iron. Iron supports oxygen transport, energy production, immune function, and other essent...",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DdjtZrxlASd"
+    },
+    {
+     "date": "2026-09-19",
+     "fmt": "Static",
+     "hook": "Real progress takes time.",
+     "theme": "Result reveal",
+     "likes": 16,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdfNdbOxQXp"
+    },
+    {
+     "date": "2026-09-19",
+     "fmt": "Static",
+     "hook": "Your hair is allowed to have off days.",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdcwoFixvqy"
+    },
+    {
+     "date": "2026-09-17",
+     "fmt": "Reel",
+     "hook": "Your hair may be shedding today because of something that happened months ago.",
+     "theme": "Hair loss education",
+     "likes": 9,
+     "comments": 0,
+     "plays": 2661,
+     "shortcode": "DdZ691wxSil"
+    },
+    {
+     "date": "2026-09-16",
+     "fmt": "Carousel",
+     "hook": "Thyroid changes, prolonged stress, and hair shedding and how are they connected?",
+     "theme": "Hair loss education",
+     "likes": 14,
+     "comments": 4,
+     "plays": null,
+     "shortcode": "DdW0fi7lPmu"
+    },
+    {
+     "date": "2026-09-15",
+     "fmt": "Reel",
+     "hook": "Your hair loss is rarely the root issue on its own,it is often a signal.",
+     "theme": "Team and credentials",
+     "likes": 28,
+     "comments": 1,
+     "plays": 4890,
+     "shortcode": "DdU2IL3RZ1f"
+    },
+    {
+     "date": "2026-09-14",
+     "fmt": "Carousel",
+     "hook": "Hair changes are rarely one-size-fits-all.",
+     "theme": "Hair loss education",
+     "likes": 7,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DdRtRgnlEBM"
+    },
+    {
+     "date": "2026-09-13",
+     "fmt": "Static",
+     "hook": "Every hair journey is personal and the body matters too.",
+     "theme": "Result reveal",
+     "likes": 7,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdPJCjJxzJD"
+    },
+    {
+     "date": "2026-09-11",
+     "fmt": "Reel",
+     "hook": "Does your wash day need a RESET or REPAIR? ✨",
+     "theme": "Promo and products",
+     "likes": 6,
+     "comments": 1,
+     "plays": 402,
+     "shortcode": "DdKKlIpxdTS"
+    },
+    {
+     "date": "2026-09-10",
+     "fmt": "Reel",
+     "hook": "Meet your Trichologist",
+     "theme": "Team and credentials",
+     "likes": 50,
+     "comments": 0,
+     "plays": 4764,
+     "shortcode": "DdH8IlPx3OE"
+    },
+    {
+     "date": "2026-09-09",
+     "fmt": "Static",
+     "hook": "Consistency. Science. Real progress.",
+     "theme": "Result reveal",
+     "likes": 7,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DdFa11lxUuV"
+    },
+    {
+     "date": "2026-09-08",
+     "fmt": "Carousel",
+     "hook": "A hair and scalp consultation is more than a quick look; it’s a chance to be heard, ask questions, and better understand what may be affecting your ha...",
+     "theme": "Treatment explainer",
+     "likes": 10,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DdC4UUIlKZj"
+    },
+    {
+     "date": "2026-09-07",
+     "fmt": "Static",
+     "hook": "Today, take a moment for you, your wellness, confidence, and goals matter. At Ottawa Hair Loss Clinic & Wellness, we’re here to support your journey t...",
+     "theme": "Other",
+     "likes": 6,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "Dc_4ixNx4eZ"
+    },
+    {
+     "date": "2026-09-06",
+     "fmt": "Reel",
+     "hook": "Sunday at the clinic",
+     "theme": "Team and credentials",
+     "likes": 14,
+     "comments": 0,
+     "plays": 470,
+     "shortcode": "Dc88H3hx4Gl"
+    },
+    {
+     "date": "2026-09-05",
+     "fmt": "Static",
+     "hook": "Hair loss can look similar on the surface but the underlying causes are very different. Understanding these distinctions helps guide proper diagnosis...",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 5,
+     "plays": null,
+     "shortcode": "Dc7AX8ERksH"
+    },
+    {
+     "date": "2026-09-01",
+     "fmt": "Reel",
+     "hook": "September is Alopecia Areata Awareness Month 💙This month, we stand together to raise awareness, offer hope, and remind everyone that healing is possib...",
+     "theme": "Awareness day and greetings",
+     "likes": 8,
+     "comments": 1,
+     "plays": 461,
+     "shortcode": "DcwD6mIxqaM"
+    },
+    {
+     "date": "2026-09-01",
+     "fmt": "Reel",
+     "hook": "Restoring confidence through science‑based hair and scalp care",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 3,
+     "plays": 401,
+     "shortcode": "DcuW4DbxfXZ"
+    },
+    {
+     "date": "2026-08-28",
+     "fmt": "Carousel",
+     "hook": "Seborrheic Dermatitis is a chronic inflammatory scalp condition often linked to Malassezia yeast, excess sebum, and barrier dysfunction. It can cause...",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 4,
+     "plays": null,
+     "shortcode": "Dcl2izelCKr"
+    },
+    {
+     "date": "2026-08-26",
+     "fmt": "Carousel",
+     "hook": "Miniaturization is the progressive shrinking of hair follicles over time, leading to thinner, shorter hairs and eventual loss of density. This process...",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DcgvekVlNqj"
+    },
+    {
+     "date": "2026-08-25",
+     "fmt": "Static",
+     "hook": "POSTPARTUM SHEDDING",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dcd-CBZRaQ4"
+    },
+    {
+     "date": "2026-08-19",
+     "fmt": "Carousel",
+     "hook": "TRACTION ALOPECIA ,  MYTHS VS FACTS",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DcO6bL_lBa5"
+    },
+    {
+     "date": "2026-08-18",
+     "fmt": "Reel",
+     "hook": "Restoring confidence through science‑based hair and scalp care",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 0,
+     "plays": 191,
+     "shortcode": "DcMfKGKRJ4N"
+    }
+   ],
+   "ranked": true,
+   "flag": "0.25 to 1x",
+   "pillars": {
+    "discovery": 64.3,
+    "interest": 50.0,
+    "consideration": 78.6,
+    "conversion": 70
+   },
+   "score": 67,
+   "rank": 2
+  },
+  {
+   "name": "FREEDOMclinic",
+   "group": "TRANSPLANT",
+   "handles": [
+    "freedomclinictoronto"
+   ],
+   "frame_slug": "freedomclinic",
+   "followers": 3663,
+   "posts": 16,
+   "reels": 6,
+   "ads": 1,
+   "conversion": {
+    "ask": "booking",
+    "ask_text": "Book, call or comment to be contacted, on 7 of 16 posts (many are facial promotions)",
+    "route": "DM, phone and website",
+    "steps": 2,
+    "steps_text": "Two taps, by DM"
+   },
+   "reel_share": 38,
+   "avg_plays": 1422.8333333333333,
+   "total_plays": 8537,
+   "ppf": 0.38843388843388843,
+   "avg_likes": 5.1875,
+   "median_likes": 3.0,
+   "total_comments": 3,
+   "avg_comments": 0.1875,
+   "median_comments": 0.0,
+   "zero_comment_posts": 15,
+   "er": 0.14673764673764675,
+   "c2l": 3.614457831325301,
+   "top": {
+    "shortcode": "Dfs-igpknWA",
+    "likes": 29,
+    "fmt": "Reel",
+    "plays": 7375,
+    "x_median": 9.7,
+    "hook": "6 months or less 👀✨"
+   },
+   "peak": {
+    "shortcode": "Dfs-igpknWA",
+    "plays": 7375,
+    "x_followers": 2.01
+   },
+   "postlog": [
+    {
+     "date": "2026-11-15",
+     "fmt": "Reel",
+     "hook": "Black Friday is here, and so is 25% off all facials 🖤✨",
+     "theme": "Promo and products",
+     "likes": 2,
+     "comments": 0,
+     "plays": 115,
+     "shortcode": "DfvjQluAvJ4"
+    },
+    {
+     "date": "2026-11-14",
+     "fmt": "Reel",
+     "hook": "6 months or less 👀✨",
+     "theme": "Result reveal",
+     "likes": 29,
+     "comments": 3,
+     "plays": 7375,
+     "shortcode": "Dfs-igpknWA"
+    },
+    {
+     "date": "2026-11-13",
+     "fmt": "Reel",
+     "hook": "Male pattern baldness. When should you act?",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 0,
+     "plays": 279,
+     "shortcode": "DfqS0yqiBaW"
+    },
+    {
+     "date": "2026-11-11",
+     "fmt": "Reel",
+     "hook": "Black Friday is here, and so is 25% off all facials 🖤",
+     "theme": "Not hair",
+     "likes": 4,
+     "comments": 0,
+     "plays": 135,
+     "shortcode": "DflJT-TgPSj"
+    },
+    {
+     "date": "2026-11-10",
+     "fmt": "Static",
+     "hook": "25% off all facials at Freedom Clinic Toronto",
+     "theme": "Not hair",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dfktub4Fgi7"
+    },
+    {
+     "date": "2026-11-02",
+     "fmt": "Static",
+     "hook": "✨ Your skin is about to level up. ✨",
+     "theme": "Partnership, launch and news",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfP5omUCrKx"
+    },
+    {
+     "date": "2026-10-30",
+     "fmt": "Carousel",
+     "hook": "☀️ THE WAIT IS FINALLY OVER! ELTAMD IS BACK! 🎉",
+     "theme": "Promo and products",
+     "likes": 7,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfItm79j1XV"
+    },
+    {
+     "date": "2026-10-29",
+     "fmt": "Reel",
+     "hook": "",
+     "theme": "Other",
+     "likes": 1,
+     "comments": 0,
+     "plays": 128,
+     "shortcode": "DfF7I7_jVIR"
+    },
+    {
+     "date": "2026-10-10",
+     "fmt": "Static",
+     "hook": "Why I Advise Against Dermarolling for Hair Loss",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeU6m9lDAj9"
+    },
+    {
+     "date": "2026-10-06",
+     "fmt": "Static",
+     "hook": "When it comes to hair loss, experience matters. Meet John Ranney, IAT, Certified Clinical Trichologist at FREEDOMclinic Toronto.",
+     "theme": "Team and credentials",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeKhTomtTcF"
+    },
+    {
+     "date": "2026-09-22",
+     "fmt": "Reel",
+     "hook": "🇨🇦 HEALTH CANADA APPROVED MEDICATED SHAMPOO",
+     "theme": "Promo and products",
+     "likes": 7,
+     "comments": 0,
+     "plays": 505,
+     "shortcode": "Ddm6mB1t3wJ"
+    },
+    {
+     "date": "2026-09-22",
+     "fmt": "Carousel",
+     "hook": "MEET THE NEWEST MEMBER OF THE FREEDOM FAMILY! 👏👏",
+     "theme": "Team and credentials",
+     "likes": 10,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdmW2iblAml"
+    },
+    {
+     "date": "2026-09-10",
+     "fmt": "Static",
+     "hook": "🇨🇦 BIG NEWS FOR CANADIAN HAIR PROFESSIONALS!",
+     "theme": "Partnership, launch and news",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdHbvAKPnyl"
+    },
+    {
+     "date": "2026-09-04",
+     "fmt": "Carousel",
+     "hook": "IT’S OFFICIAL ,  THE NEW FREEDOM STORE IS LIVE!",
+     "theme": "Partnership, launch and news",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dc31oNUlOuB"
+    },
+    {
+     "date": "2026-08-20",
+     "fmt": "Static",
+     "hook": "NEW HAIR. NEW CONFIDENCE. 30% OFF.",
+     "theme": "Promo and products",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DcRRcZBKoij"
+    },
+    {
+     "date": "2026-08-20",
+     "fmt": "Static",
+     "hook": "Strong profile. Natural definition.",
+     "theme": "Not hair",
+     "likes": 0,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DcRQ_geCZx6"
+    }
+   ],
+   "ranked": true,
+   "flag": "0.25 to 1x",
+   "pillars": {
+    "discovery": 92.9,
+    "interest": 35.7,
+    "consideration": 21.4,
+    "conversion": 85
+   },
+   "score": 58,
+   "rank": 3
+  },
+  {
+   "name": "The Toronto Hair Transplant Clinic",
+   "group": "TRANSPLANT",
+   "handles": [
+    "torontohairtransplantclinic"
+   ],
+   "frame_slug": "toronto-hair-transplant-clinic",
+   "followers": 4327,
+   "posts": 14,
+   "reels": 3,
+   "ads": 0,
+   "conversion": {
+    "ask": "none",
+    "ask_text": "No booking ask in the captions this window (one post points to the link in bio)",
+    "route": "Website in bio, no booking line",
+    "steps": 3,
+    "steps_text": "Leaves the app"
+   },
+   "reel_share": 21,
+   "avg_plays": 446.3333333333333,
+   "total_plays": 1339,
+   "ppf": 0.10315075880132502,
+   "avg_likes": 15.714285714285714,
+   "median_likes": 12.5,
+   "total_comments": 5,
+   "avg_comments": 0.35714285714285715,
+   "median_comments": 0.0,
+   "zero_comment_posts": 10,
+   "er": 0.3714219683713559,
+   "c2l": 2.272727272727273,
+   "top": {
+    "shortcode": "DeSGpEKTUyb",
+    "likes": 30,
+    "fmt": "Static",
+    "plays": null,
+    "x_median": 2.4,
+    "hook": "Hair: 1. Hair loss: 0. ⚽️"
+   },
+   "peak": {
+    "shortcode": "Dd7PilTzAJR",
+    "plays": 683,
+    "x_followers": 0.16
+   },
+   "postlog": [
+    {
+     "date": "2026-11-14",
+     "fmt": "Static",
+     "hook": "Your new hairline deserves care beyond the transplant.",
+     "theme": "Hair loss education",
+     "likes": 7,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfuoQWJTvE_"
+    },
+    {
+     "date": "2026-11-09",
+     "fmt": "Static",
+     "hook": "Give your hair the attention it deserves. Discover whether PRP is right for you! #hair #prp #toronto",
+     "theme": "Treatment explainer",
+     "likes": 20,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfVYhnmTKGL"
+    },
+    {
+     "date": "2026-11-06",
+     "fmt": "Carousel",
+     "hook": "Take the next step toward fuller hair with a personalized FUE consultation. #torontohair #hairtransplant #beforeandafter e",
+     "theme": "Treatment explainer",
+     "likes": 12,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DfaLKPXoM9R"
+    },
+    {
+     "date": "2026-10-28",
+     "fmt": "Static",
+     "hook": "What’s your FUE Game Plan? #gameday @torontofc #hairgoals #officialpartner",
+     "theme": "Treatment explainer",
+     "likes": 11,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfDWy1zTO1-"
+    },
+    {
+     "date": "2026-10-24",
+     "fmt": "Reel",
+     "hook": "Locker Room Talk: Do you think men care about their hair more than they admit? ➡️",
+     "theme": "Other",
+     "likes": 13,
+     "comments": 0,
+     "plays": 412,
+     "shortcode": "De4TGvJBop_"
+    },
+    {
+     "date": "2026-10-22",
+     "fmt": "Carousel",
+     "hook": "Good times with the TFC crowd⚽️ Thanks to everyone who stopped by and supported the Toronto Hair Transplant Clinic booth! Click the link in our bio to...",
+     "theme": "Other",
+     "likes": 27,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DezvTfZoNyZ"
+    },
+    {
+     "date": "2026-10-19",
+     "fmt": "Carousel",
+     "hook": "Your hair. Your goals. A plan designed around you. #hairgoals #beforeandafter #fuehairtransplant",
+     "theme": "Other",
+     "likes": 9,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DesERJcIGHN"
+    },
+    {
+     "date": "2026-10-14",
+     "fmt": "Carousel",
+     "hook": "A remarkable transformation with a fuller hairline and natural-looking results. Discover what’s possible at Toronto Hair Transplant Clinic. #before #a...",
+     "theme": "Result reveal",
+     "likes": 22,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DefBdQToOrV"
+    },
+    {
+     "date": "2026-10-10",
+     "fmt": "Static",
+     "hook": "Hair: 1. Hair loss: 0. ⚽️",
+     "theme": "Other",
+     "likes": 30,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DeSGpEKTUyb"
+    },
+    {
+     "date": "2026-09-30",
+     "fmt": "Reel",
+     "hook": "As Official Partners of The Toronto FC, we’ve put some thought into our own starting lineup: FUE edition💭🙌🏼⚽️#hairrestoration #officialpartner #toront...",
+     "theme": "Partnership, launch and news",
+     "likes": 24,
+     "comments": 0,
+     "plays": 683,
+     "shortcode": "Dd7PilTzAJR"
+    },
+    {
+     "date": "2026-09-23",
+     "fmt": "Static",
+     "hook": "More than just a moisturizer.",
+     "theme": "Not hair",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdpMmDRThcq"
+    },
+    {
+     "date": "2026-09-19",
+     "fmt": "Static",
+     "hook": "Toronto FC Match day is here ,  and we’re putting your hair knowledge to the test⚽️ 🚨",
+     "theme": "Promo and products",
+     "likes": 9,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdcNoUqzLu4"
+    },
+    {
+     "date": "2026-09-16",
+     "fmt": "Static",
+     "hook": "It’s all in the details.",
+     "theme": "Treatment explainer",
+     "likes": 23,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DdWYLPkzoYE"
+    },
+    {
+     "date": "2026-09-14",
+     "fmt": "Reel",
+     "hook": "Stronger hair starts with the right support.",
+     "theme": "Promo and products",
+     "likes": 7,
+     "comments": 0,
+     "plays": 244,
+     "shortcode": "DdRl8dCTkyt"
+    }
+   ],
+   "ranked": true,
+   "flag": "Below 0.25x",
+   "pillars": {
+    "discovery": 50.0,
+    "interest": 78.6,
+    "consideration": 50.0,
+    "conversion": 20
+   },
+   "score": 50,
+   "rank": 4
+  },
+  {
+   "name": "CADMEN Clinic",
+   "group": "NON-SURGICAL",
+   "handles": [
+    "cadmenclinic"
+   ],
+   "frame_slug": "cadmen-clinic",
+   "followers": 3055,
+   "posts": 15,
+   "reels": 0,
+   "ads": 1,
+   "conversion": {
+    "ask": "booking",
+    "ask_text": "Book a consultation on most posts",
+    "route": "Bio link to the clinic website",
+    "steps": 3,
+    "steps_text": "Leaves the app"
+   },
+   "reel_share": 0,
+   "avg_plays": null,
+   "total_plays": null,
+   "ppf": null,
+   "avg_likes": 9.133333333333333,
+   "median_likes": 9,
+   "total_comments": 6,
+   "avg_comments": 0.4,
+   "median_comments": 0,
+   "zero_comment_posts": 12,
+   "er": 0.3120567375886525,
+   "c2l": 4.37956204379562,
+   "top": {
+    "shortcode": "Dd-KZ1uDK2N",
+    "likes": 19,
+    "fmt": "Carousel",
+    "plays": null,
+    "x_median": 2.1,
+    "hook": "Three layers, one protocol - and each one does a different job."
+   },
+   "peak": null,
+   "postlog": [
+    {
+     "date": "2026-11-12",
+     "fmt": "Static",
+     "hook": "Nobody says 'do nothing.' They just say 'give it time.'",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfpY1L9jv1a"
+    },
+    {
+     "date": "2026-11-11",
+     "fmt": "Carousel",
+     "hook": "Not every stage of hair loss responds the same way, and a good clinic will say so before you book. Swipe for an honest map of non-surgical candidacy:...",
+     "theme": "Treatment explainer",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfncaeXmrEQ"
+    },
+    {
+     "date": "2026-11-09",
+     "fmt": "Static",
+     "hook": "Autumn gets blamed for a lot of shedding. Sometimes it earns it. But cold weather does not thin the temples, the crown and the part line in a pattern...",
+     "theme": "Hair loss education",
+     "likes": 5,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfhqjvVCruF"
+    },
+    {
+     "date": "2026-11-09",
+     "fmt": "Carousel",
+     "hook": "You've tried most of the shelf. Shampoo, supplements, a serum that promised a lot - and none of it reached the follicle, which is where hair actually...",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfgR2axCFHI"
+    },
+    {
+     "date": "2026-10-26",
+     "fmt": "Static",
+     "hook": "Price is the quiet reason most people wait. So let's spell it out.",
+     "theme": "Treatment explainer",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De96qluAnYf"
+    },
+    {
+     "date": "2026-10-23",
+     "fmt": "Static",
+     "hook": "Think a consultation is a sales pitch? It isn't. Here's how the 15 minutes go. 1. We go through your hair history - what changed, and when. 2. A pract...",
+     "theme": "Treatment explainer",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De2gaCsDSnY"
+    },
+    {
+     "date": "2026-10-18",
+     "fmt": "Carousel",
+     "hook": "Noticing thinning around your crown? Explore a personalized hair restoration plan with CADMEN Clinic and find out whether PRP is right for you.",
+     "theme": "Treatment explainer",
+     "likes": 11,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DennrXYlho9"
+    },
+    {
+     "date": "2026-10-12",
+     "fmt": "Static",
+     "hook": "Your hair journey deserves personalized care. 🤍",
+     "theme": "Treatment explainer",
+     "likes": 10,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeabBoMp-Sk"
+    },
+    {
+     "date": "2026-10-09",
+     "fmt": "Carousel",
+     "hook": "The questions almost nobody asks out loud about hair loss - answered straight, no fine print. Does it hurt? What does it cost? How long until I see an...",
+     "theme": "Hair loss education",
+     "likes": 8,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeQT1Z0CJVy"
+    },
+    {
+     "date": "2026-10-08",
+     "fmt": "Carousel",
+     "hook": "Three therapies. One physician-directed protocol. Here's what each one actually does. PRP concentrates your own growth factors. Mesotherapy micro-infu...",
+     "theme": "Treatment explainer",
+     "likes": 13,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeNoK_fCGeB"
+    },
+    {
+     "date": "2026-10-05",
+     "fmt": "Static",
+     "hook": "Hair loss isn't a men's issue with a women's exception. Many women deal with it privately: a wider part, more hair in the brush, a ponytail that feels...",
+     "theme": "Hair loss education",
+     "likes": 9,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeIRLglDSlz"
+    },
+    {
+     "date": "2026-10-05",
+     "fmt": "Static",
+     "hook": "Thinning rarely announces itself. It starts quietly: a part that looks a little wider, a crown that feels softer, a hairline that has shifted over the...",
+     "theme": "Hair loss education",
+     "likes": 9,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "DeF5hwxik5J"
+    },
+    {
+     "date": "2026-10-02",
+     "fmt": "Carousel",
+     "hook": "Three layers, one protocol - and each one does a different job.",
+     "theme": "Treatment explainer",
+     "likes": 19,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dd-KZ1uDK2N"
+    },
+    {
+     "date": "2026-09-30",
+     "fmt": "Static",
+     "hook": "1,000+ reviews, and one line keeps coming back: \"I wish I'd done this years ago.\"",
+     "theme": "Patient review",
+     "likes": 13,
+     "comments": 3,
+     "plays": null,
+     "shortcode": "Dd7VzwqDnMM"
+    },
+    {
+     "date": "2026-08-27",
+     "fmt": "Static",
+     "hook": "CADMEN Clinic Vaughan is NOW OPEN. ✨",
+     "theme": "Partnership, launch and news",
+     "likes": 16,
+     "comments": 2,
+     "plays": null,
+     "shortcode": "DcjlRu7Jdca"
+    }
+   ],
+   "ranked": true,
+   "flag": "no video",
+   "pillars": {
+    "discovery": 7.1,
+    "interest": 64.3,
+    "consideration": 64.3,
+    "conversion": 70
+   },
+   "score": 48,
+   "rank": 5
+  },
+  {
+   "name": "Nova Medical Hair Transplant",
+   "group": "TRANSPLANT",
+   "handles": [
+    "nova_medical_hair_transplant"
+   ],
+   "frame_slug": "nova-medical",
+   "followers": 10724,
+   "posts": 29,
+   "reels": 27,
+   "ads": 0,
+   "conversion": {
+    "ask": "booking",
+    "ask_text": "A booking line at the end of about half of posts",
+    "route": "Text number and website for locations across the US and Canada",
+    "steps": 3,
+    "steps_text": "Leaves the app"
+   },
+   "reel_share": 93,
+   "avg_plays": 345.55555555555554,
+   "total_plays": 9330,
+   "ppf": 0.03222263666127896,
+   "avg_likes": 2.2413793103448274,
+   "median_likes": 1,
+   "total_comments": 7,
+   "avg_comments": 0.2413793103448276,
+   "median_comments": 0,
+   "zero_comment_posts": 25,
+   "er": 0.02315142316942983,
+   "c2l": 10.76923076923077,
+   "top": {
+    "shortcode": "DcdseniAeAq",
+    "likes": 12,
+    "fmt": "Reel",
+    "plays": 901,
+    "x_median": 12.0,
+    "hook": "3,500 grafts. Parts of the surgery. And then the one year photo that makes it all make sense. 🔥"
+   },
+   "peak": {
+    "shortcode": "DcdseniAeAq",
+    "plays": 901,
+    "x_followers": 0.08
+   },
+   "postlog": [
+    {
+     "date": "2026-11-05",
+     "fmt": "Carousel",
+     "hook": "\"It can't be done.\" We hear it from men who've already lost a lot of hair and think they waited too long 👀",
+     "theme": "Hair loss education",
+     "likes": 6,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfX7qWoCHO0"
+    },
+    {
+     "date": "2026-11-03",
+     "fmt": "Reel",
+     "hook": "Only 1% can stop it on the right frame 👀",
+     "theme": "Result reveal",
+     "likes": 2,
+     "comments": 0,
+     "plays": 660,
+     "shortcode": "DfSK_N2ih2P"
+    },
+    {
+     "date": "2026-10-22",
+     "fmt": "Reel",
+     "hook": "A new hair loss pill just passed a major trial. So, no more hair transplants? 💊",
+     "theme": "Treatment explainer",
+     "likes": 1,
+     "comments": 0,
+     "plays": 383,
+     "shortcode": "DezKqZTgdqw"
+    },
+    {
+     "date": "2026-10-14",
+     "fmt": "Reel",
+     "hook": "🧐 Can hair for a transplant really come from anywhere on your body?",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 260,
+     "shortcode": "Deew6yfKWP4"
+    },
+    {
+     "date": "2026-10-07",
+     "fmt": "Reel",
+     "hook": "So you got the hair transplant. Amazing. 🙌",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": 404,
+     "shortcode": "DeM8NO8vkCA"
+    },
+    {
+     "date": "2026-10-05",
+     "fmt": "Reel",
+     "hook": "⚡ Can a hair transplant actually fail… or be rejected?",
+     "theme": "Treatment explainer",
+     "likes": 1,
+     "comments": 0,
+     "plays": 314,
+     "shortcode": "DeIRF4Jv35u"
+    },
+    {
+     "date": "2026-09-30",
+     "fmt": "Reel",
+     "hook": "👀 Still waiting for your hairline to come back on its own? Hate to break it to you… it’s not coming. 😬 But here’s the good part - you can bring it bac...",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 0,
+     "plays": 179,
+     "shortcode": "Dd60Gifqc4A"
+    },
+    {
+     "date": "2026-09-28",
+     "fmt": "Reel",
+     "hook": "🧔 So… what actually goes into getting a #beardtransplant?",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": 234,
+     "shortcode": "Dd1gxXOKEGB"
+    },
+    {
+     "date": "2026-09-23",
+     "fmt": "Reel",
+     "hook": "Your pillow is not your friend after a #hairtransplantsurgery. Not for the first few nights anyway. 😅",
+     "theme": "Treatment explainer",
+     "likes": 1,
+     "comments": 1,
+     "plays": 306,
+     "shortcode": "DdodBeKqyTn"
+    },
+    {
+     "date": "2026-09-21",
+     "fmt": "Reel",
+     "hook": "🛑 Is your donor area really “safe”… or can it thin out too? Most people think donor hair is invincible - but Erik just dropped a question that flips t...",
+     "theme": "Hair loss education",
+     "likes": 0,
+     "comments": 0,
+     "plays": 214,
+     "shortcode": "DdjqcNKKHeF"
+    },
+    {
+     "date": "2026-09-17",
+     "fmt": "Reel",
+     "hook": "The questions literally every patient asks us: Why didn’t I do this sooner? 😅",
+     "theme": "Patient review",
+     "likes": 0,
+     "comments": 0,
+     "plays": 202,
+     "shortcode": "DdZDhOlKwq1"
+    },
+    {
+     "date": "2026-09-16",
+     "fmt": "Reel",
+     "hook": "💥 Think male pattern baldness is impossible to fix? Think again. Thousands of patients prove otherwise!",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 1,
+     "plays": 253,
+     "shortcode": "DdXAE19PK49"
+    },
+    {
+     "date": "2026-09-13",
+     "fmt": "Reel",
+     "hook": "We asked him mid-surgery what surprised him most. He didn’t say the result. 👀",
+     "theme": "Patient review",
+     "likes": 7,
+     "comments": 0,
+     "plays": 797,
+     "shortcode": "DdOoLCDhowR"
+    },
+    {
+     "date": "2026-09-12",
+     "fmt": "Reel",
+     "hook": "✅ There are more ways to do a hair transplant than most people realize. 🚫 And not all of them are created equal.",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 178,
+     "shortcode": "DdMOTKbB4RO"
+    },
+    {
+     "date": "2026-09-11",
+     "fmt": "Reel",
+     "hook": "🚀 Big transformation, small graft count.",
+     "theme": "Result reveal",
+     "likes": 3,
+     "comments": 2,
+     "plays": 382,
+     "shortcode": "DdJf-69qRuU"
+    },
+    {
+     "date": "2026-09-10",
+     "fmt": "Reel",
+     "hook": "Most failed hair transplants weren’t bad luck. Someone made a decision that prioritized speed over your scalp. 👀",
+     "theme": "Treatment explainer",
+     "likes": 2,
+     "comments": 0,
+     "plays": 164,
+     "shortcode": "DdHRn60BNeO"
+    },
+    {
+     "date": "2026-09-09",
+     "fmt": "Reel",
+     "hook": "Think #hairloss is an older age problem? Think again!",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 0,
+     "plays": 220,
+     "shortcode": "DdEYPDkKhgW"
+    },
+    {
+     "date": "2026-09-08",
+     "fmt": "Carousel",
+     "hook": "One day of surgery. Twelve months of results. Everything in between is what actually matters. 👀",
+     "theme": "Treatment explainer",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdByT6alWhc"
+    },
+    {
+     "date": "2026-09-05",
+     "fmt": "Reel",
+     "hook": "✅ You will wash your hair after a hair transplant. 🚫 Just not the way you think, and not when you think. This is the episode that saves grafts. 👀",
+     "theme": "Treatment explainer",
+     "likes": 1,
+     "comments": 0,
+     "plays": 186,
+     "shortcode": "Dc6LlmrhbGW"
+    },
+    {
+     "date": "2026-09-01",
+     "fmt": "Reel",
+     "hook": "❌ Hair transplants are too expensive. ✅ Expensive compared to what, exactly? 👀",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 201,
+     "shortcode": "DcvyW1PqlXD"
+    },
+    {
+     "date": "2026-08-30",
+     "fmt": "Reel",
+     "hook": "He looked at his brother and decided he wasn’t going to wait. 👀",
+     "theme": "Patient review",
+     "likes": 5,
+     "comments": 0,
+     "plays": 860,
+     "shortcode": "Dcq0ctNh_eY"
+    },
+    {
+     "date": "2026-08-29",
+     "fmt": "Reel",
+     "hook": "✅ PRP works better when you time it right.",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 163,
+     "shortcode": "DcoI2oBBHs1"
+    },
+    {
+     "date": "2026-08-27",
+     "fmt": "Reel",
+     "hook": "Most failed hair transplants weren’t accidents. They were predictable. 👀🚨",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 317,
+     "shortcode": "Dcizlc8KCGm"
+    },
+    {
+     "date": "2026-08-26",
+     "fmt": "Reel",
+     "hook": "❌ Hair transplants don’t work for women. ✅ Our Miami surgeon just spent 1 minute proving otherwise. 👀",
+     "theme": "Hair loss education",
+     "likes": 2,
+     "comments": 0,
+     "plays": 196,
+     "shortcode": "DcgRDcCKony"
+    },
+    {
+     "date": "2026-08-25",
+     "fmt": "Reel",
+     "hook": "3,500 grafts. Parts of the surgery. And then the one year photo that makes it all make sense. 🔥",
+     "theme": "Result reveal",
+     "likes": 12,
+     "comments": 0,
+     "plays": 901,
+     "shortcode": "DcdseniAeAq"
+    },
+    {
+     "date": "2026-08-24",
+     "fmt": "Reel",
+     "hook": "The hairline is the first thing that ages a face. Most people don’t realize it until a plastic surgeon points it out. 👀",
+     "theme": "Treatment explainer",
+     "likes": 7,
+     "comments": 3,
+     "plays": 594,
+     "shortcode": "Dcbh1iTgH-0"
+    },
+    {
+     "date": "2026-08-23",
+     "fmt": "Reel",
+     "hook": "If I knew it was going to be like this, I wouldn’t have stressed at all. 😅",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": 282,
+     "shortcode": "DcYrhRwBHdm"
+    },
+    {
+     "date": "2026-08-22",
+     "fmt": "Reel",
+     "hook": "✅ PRP actually works for hair loss.",
+     "theme": "Treatment explainer",
+     "likes": 2,
+     "comments": 0,
+     "plays": 281,
+     "shortcode": "DcWGFkch3te"
+    },
+    {
+     "date": "2026-08-21",
+     "fmt": "Reel",
+     "hook": "At #NovaMedicalHairTransplant, we specialize in FUE: no scalpels, no stitches, just precision and your own hair, exactly where you want it. Hair trans...",
+     "theme": "Treatment explainer",
+     "likes": 0,
+     "comments": 0,
+     "plays": 199,
+     "shortcode": "DcThT7Dh3rv"
+    }
+   ],
+   "ranked": true,
+   "flag": "Below 0.25x",
+   "pillars": {
+    "discovery": 35.7,
+    "interest": 21.4,
+    "consideration": 35.7,
+    "conversion": 70
+   },
+   "score": 40,
+   "rank": 6
+  },
+  {
+   "name": "Toronto Hair Transplant Surgeons",
+   "group": "TRANSPLANT",
+   "handles": [
+    "torontohairtransplantsurgeons"
+   ],
+   "frame_slug": "toronto-hair-transplant-surgeons",
+   "followers": 16908,
+   "posts": 25,
+   "reels": 3,
+   "ads": 12,
+   "conversion": {
+    "ask": "general",
+    "ask_text": "Link in bio for consultations on a few posts (4 of 25 with a booking ask, 5 more with a general ask)",
+    "route": "Bio link page with a free virtual consult booking link",
+    "steps": 2,
+    "steps_text": "Two taps, through the bio"
+   },
+   "reel_share": 12,
+   "avg_plays": 163,
+   "total_plays": 489,
+   "ppf": 0.009640406907972557,
+   "avg_likes": 2.68,
+   "median_likes": 3,
+   "total_comments": 1,
+   "avg_comments": 0.04,
+   "median_comments": 0,
+   "zero_comment_posts": 24,
+   "er": 0.016087059380175066,
+   "c2l": 1.4925373134328357,
+   "top": {
+    "shortcode": "Ddmxlk-ua86",
+    "likes": 5,
+    "fmt": "Static",
+    "plays": null,
+    "x_median": 1.7,
+    "hook": "What exactly is Secretome?"
+   },
+   "peak": {
+    "shortcode": "DciqCClB0WQ",
+    "plays": 273,
+    "x_followers": 0.02
+   },
+   "postlog": [
+    {
+     "date": "2026-11-14",
+     "fmt": "Reel",
+     "hook": "Personal responsibility, genuine commitment, and outstanding results. Join us on a life-changing journey in hair restoration.",
+     "theme": "Result reveal",
+     "likes": 3,
+     "comments": 0,
+     "plays": 111,
+     "shortcode": "DfubuivTFRa"
+    },
+    {
+     "date": "2026-11-11",
+     "fmt": "Static",
+     "hook": "",
+     "theme": "Other",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfkPWH9o5ks"
+    },
+    {
+     "date": "2026-11-09",
+     "fmt": "Reel",
+     "hook": "The crown is one of the most technically demanding areas to restore.",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 0,
+     "plays": 105,
+     "shortcode": "DfiOcTTIVtL"
+    },
+    {
+     "date": "2026-11-08",
+     "fmt": "Static",
+     "hook": "⭐ Another amazing review!",
+     "theme": "Patient review",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dfaw5UROQS7"
+    },
+    {
+     "date": "2026-11-06",
+     "fmt": "Static",
+     "hook": "Not every type or stage of hair loss calls for the same treatment.",
+     "theme": "Treatment explainer",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfDVE7khQBl"
+    },
+    {
+     "date": "2026-11-04",
+     "fmt": "Static",
+     "hook": "You may have heard that you can predict your future hair by looking at your mother’s father.",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfDVrHAhqkj"
+    },
+    {
+     "date": "2026-10-31",
+     "fmt": "Carousel",
+     "hook": "✨ Confidence restored!",
+     "theme": "Result reveal",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfKDc-ageJ0"
+    },
+    {
+     "date": "2026-10-27",
+     "fmt": "Static",
+     "hook": "“Thinning” and “balding” are often used interchangeably, but they can describe different stages or patterns of hair loss.",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DfAwSWgB2Q-"
+    },
+    {
+     "date": "2026-10-24",
+     "fmt": "Carousel",
+     "hook": "🌿 Natural beauty, enhanced! We believe in results that make you look and feel like the best version of yourself.",
+     "theme": "Result reveal",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De4JVlXgfge"
+    },
+    {
+     "date": "2026-10-23",
+     "fmt": "Carousel",
+     "hook": "Secretome begins with something very personal: your own hair follicles.",
+     "theme": "Treatment explainer",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "De1cirKgbnF"
+    },
+    {
+     "date": "2026-10-22",
+     "fmt": "Static",
+     "hook": "⭐ Another amazing review! When you look good, you feel even better. Nothing makes us happier than seeing our patients walk out with confidence!",
+     "theme": "Patient review",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DezznuJBGAW"
+    },
+    {
+     "date": "2026-10-14",
+     "fmt": "Static",
+     "hook": "You do not have to wait until hair loss becomes advanced before asking what is happening.",
+     "theme": "Hair loss education",
+     "likes": 1,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DefTVI9BK7n"
+    },
+    {
+     "date": "2026-10-11",
+     "fmt": "Static",
+     "hook": "Wishing you and yours a wonderful Thanksgiving!",
+     "theme": "Awareness day and greetings",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeXW7N1PM5X"
+    },
+    {
+     "date": "2026-10-06",
+     "fmt": "Static",
+     "hook": "🌟  Your kind words mean everything to us! Helping patients feel their best is our mission, and reviews like this make it all worth it.",
+     "theme": "Patient review",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DeKPu9fxph3"
+    },
+    {
+     "date": "2026-09-30",
+     "fmt": "Carousel",
+     "hook": "A successful result starts long before the procedure itself.",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dd64zofGt7v"
+    },
+    {
+     "date": "2026-09-22",
+     "fmt": "Static",
+     "hook": "What exactly is Secretome?",
+     "theme": "Treatment explainer",
+     "likes": 5,
+     "comments": 1,
+     "plays": null,
+     "shortcode": "Ddmxlk-ua86"
+    },
+    {
+     "date": "2026-09-21",
+     "fmt": "Static",
+     "hook": "From your first call to your final result - we're with you every step of the way.",
+     "theme": "Other",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Ddjv8W1IQVj"
+    },
+    {
+     "date": "2026-09-16",
+     "fmt": "Carousel",
+     "hook": "A 5-star experience for a 5-star patient! We take pride in providing top-quality care and nothing beats the feeling of a happy patient!",
+     "theme": "Patient review",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdXUEjVjnCm"
+    },
+    {
+     "date": "2026-09-14",
+     "fmt": "Static",
+     "hook": "One of the most common misconceptions about hair transplantation is that donor hair simply “grows back” after it is removed.",
+     "theme": "Treatment explainer",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DdR7rWUhU5E"
+    },
+    {
+     "date": "2026-09-03",
+     "fmt": "Carousel",
+     "hook": "A successful result starts long before the procedure itself.",
+     "theme": "Hair loss education",
+     "likes": 4,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dc0xY7nlCi5"
+    },
+    {
+     "date": "2026-09-02",
+     "fmt": "Static",
+     "hook": "A changing hairline can happen for different reasons, but one of the most common is hereditary male pattern hair loss.",
+     "theme": "Hair loss education",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "Dcy5SVbIN06"
+    },
+    {
+     "date": "2026-08-27",
+     "fmt": "Reel",
+     "hook": "🧐 Curious what recovery from a hair transplant looks like?",
+     "theme": "Treatment explainer",
+     "likes": 3,
+     "comments": 0,
+     "plays": 273,
+     "shortcode": "DciqCClB0WQ"
+    },
+    {
+     "date": "2026-08-26",
+     "fmt": "Static",
+     "hook": "🥰 Your kind words mean everything to us! Helping patients feel their best is our mission, and reviews like this make it all worth it. Thank you!",
+     "theme": "Patient review",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DceW9TRoBq5"
+    },
+    {
+     "date": "2026-08-25",
+     "fmt": "Carousel",
+     "hook": "🌱 Results you need to see to believe!",
+     "theme": "Result reveal",
+     "likes": 2,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DceYOn3GplA"
+    },
+    {
+     "date": "2026-08-20",
+     "fmt": "Carousel",
+     "hook": "Female hair loss doesn’t always call for the same solution.",
+     "theme": "Hair loss education",
+     "likes": 3,
+     "comments": 0,
+     "plays": null,
+     "shortcode": "DcREZDnDoHY"
+    }
+   ],
+   "ranked": true,
+   "flag": "Below 0.25x",
+   "pillars": {
+    "discovery": 21.4,
+    "interest": 7.1,
+    "consideration": 7.1,
+    "conversion": 60
+   },
+   "score": 22,
+   "rank": 7
+  }
+ ],
+ "themes": {
+  "Partnership, launch and news": {
+   "posts": 9,
+   "median_likes": 24,
+   "share": 5,
+   "top_brand": [
+    "Truly You",
+    4
+   ],
+   "brands": 4
+  },
+  "Team and credentials": {
+   "posts": 7,
+   "median_likes": 17,
+   "share": 4,
+   "top_brand": [
+    "Ottawa Hair Loss Clinic",
+    4
+   ],
+   "brands": 3
+  },
+  "Other": {
+   "posts": 10,
+   "median_likes": 7.5,
+   "share": 6,
+   "top_brand": [
+    "The Toronto Hair Transplant Clinic",
+    4
+   ],
+   "brands": 5
+  },
+  "Result reveal": {
+   "posts": 19,
+   "median_likes": 7,
+   "share": 11,
+   "top_brand": [
+    "Ottawa Hair Loss Clinic",
+    7
+   ],
+   "brands": 6
+  },
+  "Hair loss education": {
+   "posts": 65,
+   "median_likes": 6,
+   "share": 37,
+   "top_brand": [
+    "Ottawa Hair Loss Clinic",
+    32
+   ],
+   "brands": 7
+  },
+  "Promo and products": {
+   "posts": 13,
+   "median_likes": 6,
+   "share": 7,
+   "top_brand": [
+    "Ottawa Hair Loss Clinic",
+    4
+   ],
+   "brands": 4
+  },
+  "Awareness day and greetings": {
+   "posts": 6,
+   "median_likes": 6.0,
+   "share": 3,
+   "top_brand": [
+    "Ottawa Hair Loss Clinic",
+    3
+   ],
+   "brands": 3
+  },
+  "Not hair": {
+   "posts": 4,
+   "median_likes": 3.5,
+   "share": 2,
+   "top_brand": [
+    "FREEDOMclinic",
+    3
+   ],
+   "brands": 2
+  },
+  "Treatment explainer": {
+   "posts": 32,
+   "median_likes": 3.0,
+   "share": 18,
+   "top_brand": [
+    "Nova Medical Hair Transplant",
+    14
+   ],
+   "brands": 6
+  },
+  "Patient review": {
+   "posts": 9,
+   "median_likes": 3,
+   "share": 5,
+   "top_brand": [
+    "Toronto Hair Transplant Surgeons",
+    5
+   ],
+   "brands": 3
+  }
+ },
+ "formats": {
+  "Reel": {
+   "posts": 65,
+   "median_likes": 5
+  },
+  "Carousel": {
+   "posts": 48,
+   "median_likes": 7.5
+  },
+  "Static": {
+   "posts": 61,
+   "median_likes": 6
+  }
+ },
+ "stage1": [
+  {
+   "name": "FREEDOMclinic",
+   "ppf": 0.38843388843388843
+  },
+  {
+   "name": "Truly You",
+   "ppf": 0.3862264229504101
+  },
+  {
+   "name": "Ottawa Hair Loss Clinic",
+   "ppf": 0.29779217027014016
+  },
+  {
+   "name": "The Toronto Hair Transplant Clinic",
+   "ppf": 0.10315075880132502
+  },
+  {
+   "name": "Nova Medical Hair Transplant",
+   "ppf": 0.03222263666127896
+  },
+  {
+   "name": "Toronto Hair Transplant Surgeons",
+   "ppf": 0.009640406907972557
+  }
+ ],
+ "stage2": [
+  {
+   "name": "Truly You",
+   "avg_comments": 1.4090909090909092
+  },
+  {
+   "name": "Ottawa Hair Loss Clinic",
+   "avg_comments": 1.1886792452830188
+  },
+  {
+   "name": "CADMEN Clinic",
+   "avg_comments": 0.4
+  },
+  {
+   "name": "The Toronto Hair Transplant Clinic",
+   "avg_comments": 0.35714285714285715
+  },
+  {
+   "name": "Nova Medical Hair Transplant",
+   "avg_comments": 0.2413793103448276
+  },
+  {
+   "name": "FREEDOMclinic",
+   "avg_comments": 0.1875
+  },
+  {
+   "name": "Toronto Hair Transplant Surgeons",
+   "avg_comments": 0.04
+  }
+ ]
+}
